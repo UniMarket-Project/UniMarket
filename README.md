@@ -1,57 +1,111 @@
-# UniMarket
+# 🎓 UniMarket — Verified Campus Marketplace Platform
 
-A verified campus marketplace connecting students, staff, and service providers within a university community.
-
----
-
-## 👥 Project Team & Contributors
-
-### Backend Engineering
-- **Bekam Dawit Mulugeta** — `CTC-6256-26`
-- **Samuel Belihu Lencho** — `CTC-4166-26`
-- **Daniel Worku Gemehu** — `CTC-1453-26`
-
-### Frontend Engineering
-- **Desalegn Teresa Tadele** — `CTC-2097`
-- **Nafyad Aman Guye** — `CTC-1402-26`
-- **Naol Kefeni Midekesa** — `CTC-1389-26`
+> **A secure, verified C2C and B2C marketplace ecosystem designed specifically for university communities (launch baseline: Addis Ababa University).**
 
 ---
 
-## 📌 Overview
+## 📌 Project Submission & Overview
 
-**UniMarket** is a trusted web platform designed to give university communities a single, verified place to buy, sell, rent, lend, exchange, and request items and services. Tailored specifically for campus environments (with Addis Ababa University as the initial launch baseline), UniMarket solves the friction and risks of informal campus commerce.
+This project submission is prepared according to the required submission format:
 
-Before any transaction can occur, members verify their university identity (student ID, staff affiliation, or authorized provider credentials). Clear two-sided confirmations, near-real-time communication, ratings, reports, and administrative moderation replace informal Telegram groups, bulletin boards, and unverified social media channels.
+### 🎥 Video Presentation (5-Minute Walkthrough)
+* **Watch Video:** **[UniMarket 5-Minute Project Demo & Walkthrough (Voiceover Included)](https://drive.google.com/file/d/1vTiRR9Qe8w9ma4cdM2P4SgxcS5zRCkjz/view?usp=sharing)**
+* **Content:** Complete demonstration of user onboarding, student ID verification, listing creation, student demand board (requests), context-aware messaging, two-sided deal confirmation, review system, and admin moderation queue.
 
-### Core Loop (MVP)
-$$\text{Sign Up} \longrightarrow \text{Get Verified} \longrightarrow \text{List or Request} \longrightarrow \text{Discover} \longrightarrow \text{Message} \longrightarrow \text{Confirm Deal (Both Sides)} \longrightarrow \text{Rate \& Review}$$
+### 📄 Project PRD & Specifications Document
+* **Document Link:** **[UniMarket Product Requirements Document (PRD v1.1)](https://drive.google.com/file/d/1w48m2F3sFv3ASqx1FDJX1r68-b0g8WBB/view?usp=sharing)**
+
+### 👥 Team Information (Full Names & CTC IDs)
+
+| Full Name | CTC ID | Team Role & Domain |
+| :--- | :--- | :--- |
+| **Bekam Dawit Mulugeta** | `CTC-6256-26` | **Backend Engineering & System Architecture** |
+| **Samuel Belihu Lencho** | `CTC-4166-26` | **Backend Engineering & API Development** |
+| **Daniel Worku Gemehu** | `CTC-1453-26` | **Backend Engineering & Database Design** |
+| **Desalegn Teresa Tadele** | `CTC-2097` | **Frontend Engineering & UI/UX** |
+| **Nafyad Aman Guye** | `CTC-1402-26` | **Frontend Engineering & State Management** |
+| **Naol Kefeni Midekesa** | `CTC-1389-26` | **Frontend Engineering & Component Design** |
 
 ---
 
-## 🚨 The Problem
-
-Commerce within university campuses currently relies on fragmented, informal channels:
-
-- **Fragmented Discovery:** Listings and student requests are buried in crowded group chats and physical boards, disappearing within minutes.
-- **No Identity Verification:** No reliable way to confirm that a buyer or seller is genuinely an active student, staff member, or vetted provider.
-- **Unstructured Transactions:** Deals are negotiated casually with zero paper trail, no clear terms, and no escrow or verified receipt.
-- **Zero Accountability:** No built-in reputation score, no formal reporting for bad actors or scams, and no dispute trail.
+## 🏷️ Project Domain & Industry Focus
+* **Domain:** **Campus E-Commerce / Student-to-Student (C2C) & Provider-to-Student (B2C) Hyperlocal Commerce**
+* **Target Audience:** University undergraduate & postgraduate students, faculty/staff, and verified local campus service providers.
+* **Geographic Baseline:** Addis Ababa University (AAU campuses), expandable to universities across Ethiopia and East Africa.
 
 ---
 
-## 💡 The Solution
+## 🚨 The Problem We Solve
 
-UniMarket provides each university campus with a dedicated, verified ecosystem:
+Campus commerce currently relies on fragmented, insecure, and informal channels (Telegram groups, WhatsApp chats, unmoderated social media, and physical bulletin boards). This creates critical challenges:
 
-1. **Identity Verification:** Students and providers submit campus/national credentials. Only verified accounts can publish listings, post requests, or initiate deals.
-2. **8 Listing Types:** Sell, Rent, Lend, Exchange, Service, Food, and Transport.
-3. **Student Demand Board (Requests):** Students post needs (`have` / `want` for swaps; budget min/max) and sellers or peers can respond with one-click chat.
-4. **Context-Aware Messaging:** Direct in-app messaging tied directly to specific listings or transactions.
-5. **Two-Sided Deal Confirmation:** State machine transitions from `pending` $\rightarrow$ `in_progress` $\rightarrow$ `completed` only when both buyer and seller confirm handover.
-6. **Recorded Offline Payments:** In-person cash or bank transfer tracking with explicit non-escrow safety warnings.
-7. **Reputation & Trust:** Post-transaction 1–5 star reviews and aggregate ratings visible on public profiles.
-8. **Community Moderation:** Reporting with an auto-hide threshold (3 reports automatically hide a listing) and an admin dashboard to warn or suspend users.
+* **Fragmented & Ephemeral Discovery:** Listings and student requests get buried within minutes under hundreds of spam messages, resulting in missed deals and wasted time.
+* **Zero Identity Verification & High Fraud Risk:** Anyone can join campus groups anonymously. Buyers and sellers face scams, impersonation, ghosting, and stolen merchandise with no accountability.
+* **Unstructured & Risky Transactions:** Deals are agreed informally with no transaction receipts, no delivery confirmation mechanism, and zero proof of handover.
+* **No Reputation or Recourse:** Students have no way to verify seller credibility beforehand, no seller rating history, and no dispute or abuse reporting mechanism.
+
+---
+
+## 💡 The Solution: UniMarket
+
+**UniMarket** transforms informal campus trading into a structured, safe, and accountable campus marketplace:
+
+* **Mandatory Identity Verification:** Only users who submit a valid student ID, staff credential, or vetted business license can transact.
+* **Campus-Centric Features:** Built specifically around student budgets, campus dormitory pick-ups, textbook swaps, equipment rentals, and peer services.
+* **Protected Deal Lifecycle:** A two-sided confirmation state machine ensures deals are only marked completed when both parties verify receipt and handover.
+* **Community Safety & Moderation:** Automated 3-strike hiding threshold on reported items, paired with administrative review and suspension mechanisms.
+
+```
+┌────────────────┐      ┌────────────────┐      ┌────────────────┐      ┌────────────────┐      ┌────────────────┐
+│  1. Sign Up &  │ ──►  │ 2. List Item / │ ──►  │ 3. Discover &  │ ──►  │ 4. Two-Sided   │ ──►  │ 5. Rate, Review│
+│  Verify ID     │      │ Post Request   │      │ In-App Chat    │      │ Handover Deal  │      │ & Build Trust  │
+└────────────────┘      └────────────────┘      └────────────────┘      └────────────────┘      └────────────────┘
+```
+
+---
+
+## ⭐ Main Features in Detail
+
+* **🔐 Mandatory Campus Identity Verification:**
+  * **Students, staff, and campus providers submit institutional credentials** before obtaining trading privileges.
+  * **AES-256-GCM encryption and HMAC-SHA256 indexing** protect sensitive student identification numbers from data leaks.
+  * **Admin approval workflow** guarantees only verified members of the academic community can publish listings or initiate transactions.
+
+* **📦 Multi-Category 8-Type Listing System:**
+  * **Supports 8 distinct commerce types:** **Sell**, **Rent**, **Lend**, **Exchange/Swap**, **Service**, **Food**, **Transport**, and **Donation/Other**.
+  * **Media upload with client-side compression** supporting up to 5 images per listing via cloud object storage (S3/Cloudflare R2) and local fallback.
+  * **Fast search and multi-facet filtering** by campus, price bounds, item condition, listing type, and category.
+
+* **📢 Student Demand Board ("Requests"):**
+  * **A reverse-marketplace where students post what they need** (e.g., specific textbooks, dorm essentials, lab coats, calculators, or peer tutoring).
+  * **"Have / Want" exchange specifications** enable direct peer-to-peer bartering without cash outlays.
+  * **Instant connection trigger** allowing sellers or peers who have the item to respond with a single click.
+
+* **💬 Context-Aware Private Messaging:**
+  * **Direct 1-on-1 conversations** anchored directly to the listing or transaction being negotiated.
+  * **Integrated price negotiation and deal status chips** embedded directly in the message thread.
+  * **Unread counters and low-latency polling updates** keep communication active and transparent.
+
+* **🤝 Two-Sided Deal Confirmation State Machine:**
+  * **Eliminates ghosting and transaction ambiguity** through strict state progression: `pending` $\rightarrow$ `in_progress` $\rightarrow$ `completed` (or `cancelled`).
+  * **Mutual confirmation requirement:** Both the buyer and the seller must explicitly click "Confirm Handover" for the transaction to finalize.
+  * **Automatic inventory reservation** prevents double-selling while a deal is in progress.
+
+* **💵 Recorded Offline Campus Payments:**
+  * **Supports campus-friendly payment modes** including cash on handover and mobile banking transfers (Telebirr, CBE Birr).
+  * **Explicit safety disclaimers** and non-escrow payment records create an audit trail for both parties.
+
+* **⭐ Trust Score & Verified Reputation:**
+  * **1 to 5 star ratings and written reviews** can only be left by verified parties who have successfully completed a confirmed transaction.
+  * **Public reputation profiles** displaying cumulative score, completed deals count, and verification badges to build campus-wide credibility.
+
+* **🛡️ Community Moderation & Auto-Hide Protection:**
+  * **Crowdsourced reporting system** for suspicious items, prohibited goods, harassment, or fraudulent listings.
+  * **Automated 3-report threshold:** Any listing flagged by 3 independent verified members is automatically hidden immediately until admin review.
+  * **Comprehensive Admin Portal:** Verification queue review, report resolution, official warnings, and temporary or permanent account suspensions.
+
+* **🌐 Bilingual Localization (i18n):**
+  * **Seamless dual-language interface** supporting **English** and **Amharic (አማርኛ)**.
 
 ---
 
@@ -75,35 +129,34 @@ In accordance with the **MVP Product Requirements Document (PRD v1.1)**, the pro
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Implementation Details
 
-Built on **(React SPA + Express Modular Monolith)** as outlined in the Technical Specification and PRD:
+Built using an enterprise-grade TypeScript Monorepo architecture **(React SPA + Express Modular Monolith)**:
 
-### Frontend (`apps/web`)
-- **Core:** React 18, Vite, TypeScript, React Router v7
-- **Styling & UI:** Tailwind CSS, Lucide React icons, Class Variance Authority
-- **State Management & Data Fetching:** TanStack React Query (server state), Zustand (session & UI state)
-- **Forms & Validation:** React Hook Form with Zod schemas shared directly from `@unimarket/shared`
-- **Networking:** Axios with interceptors for silent token refresh via HttpOnly cookies
-- **Media Optimization:** Client-side image compression (`browser-image-compression`, max 5 MB per image)
-- **Localization:** Bilingual architecture with i18n support (English default, Amharic localization keys)
+### Frontend Application (`apps/web`)
+* **Framework & Build Tool:** React 18, Vite, TypeScript, React Router v7
+* **Styling & UI Components:** Tailwind CSS, Lucide React icons, Radix UI primitives
+* **State Management & Data Fetching:** TanStack React Query (server state cache), Zustand (client/auth state)
+* **Form Management & Validation:** React Hook Form integrated with Zod schemas shared from `@unimarket/shared`
+* **Networking & Resilience:** Axios with automatic token refresh interceptors via secure HttpOnly cookies
+* **Client-Side Optimization:** Browser image compression before upload (max 5MB limit)
+* **Internationalization:** i18next support (English & Amharic)
 
-### Backend (`apps/api`)
-- **Runtime & Framework:** Node.js (>= 20.x / 22.x LTS), Express 4, TypeScript
-- **Database & ORM:** PostgreSQL with Prisma ORM
-- **Validation:** Zod (single source of truth shared between client and server)
-- **Security & Cryptography:**
-  - Short-lived JWT access tokens (1 hour, stored in memory on the client)
-  - Rotating refresh tokens (30 days, stored in HttpOnly cookies, SHA-256 hashed in database)
-  - Sensitive data protection: AES-256-GCM encryption and HMAC-SHA256 hashing for student ID numbers
-  - Helmet security headers, CORS allowlist, and `express-rate-limit`
-- **Logging:** Structured JSON logging via Pino and Pino-HTTP
-- **Jobs & Scheduling:** In-process scheduled tasks using `node-cron` (auto-expiring stale deals, lifting temporary suspensions)
-- **File Storage:** S3-compatible presigned URL uploads (AWS S3 / Cloudflare R2 / MinIO) with local disk fallback
+### Backend API (`apps/api`)
+* **Runtime & Framework:** Node.js (LTS), Express 4, TypeScript
+* **Database & ORM:** PostgreSQL with Prisma ORM (14 normalized data models)
+* **Validation & Security:**
+  * Shared Zod schemas ensuring end-to-end type safety between client and server
+  * Short-lived access JWTs (in-memory) + rotating refresh tokens (HttpOnly cookie, SHA-256 hashed in DB)
+  * AES-256-GCM encryption for student ID documents and HMAC-SHA256 for blinded indexed lookups
+  * Helmet security headers, strict CORS policy, and express rate limiting
+* **Logging & Observability:** Structured JSON logging with Pino & Pino-HTTP (automatic PII redaction)
+* **Background Scheduling:** In-process `node-cron` jobs for auto-expiring stale offers and lifting temporary suspensions
+* **Media Storage:** Dual-mode storage engine supporting S3/Cloudflare R2 presigned uploads and local disk fallback
 
 ### Monorepo & Shared Packages
-- **`packages/shared`:** Shared Zod schemas, TypeScript DTOs, enums, error codes, and campus constants
-- **`packages/tsconfig`:** Shared TypeScript configuration presets (`base.json`, `node.json`, `react.json`)
+* **`packages/shared`:** Shared Zod validation schemas, TypeScript DTOs, domain enums, error codes, and campus constants
+* **`packages/tsconfig`:** Shared base TypeScript compiler configs
 
 ---
 
@@ -114,7 +167,7 @@ Built on **(React SPA + Express Modular Monolith)** as outlined in the Technical
                      React 18 SPA (Vite) — Responsive Web App
                Tailwind CSS, TanStack Query, Zustand, Axios Client
                                        │
-                              HTTPS REST & Polling
+                               HTTPS REST & Polling
                                        │
                                    API LAYER
                        Express.js — Modular Monolith
@@ -152,7 +205,7 @@ apps/api/src/
 
 ## 🗄️ Database Schema (MVP Models)
 
-Data is modeled using **Prisma ORM** targeting **PostgreSQL**. All primary keys are UUIDs, timestamps are stored in UTC, and sensitive PII is encrypted:
+Data is modeled using **Prisma ORM** targeting **PostgreSQL**. All primary keys are UUIDs, timestamps are in UTC, and sensitive PII is encrypted:
 
 | Model / Table | Purpose & Notes |
 |---|---|
@@ -171,16 +224,13 @@ Data is modeled using **Prisma ORM** targeting **PostgreSQL**. All primary keys 
 | `notifications` | In-app user notifications for messages, deals, ratings, and warnings |
 | `audit_log` | Append-only immutable log recording administrative actions |
 
-> [!NOTE]
-> Tables for `disputes`, `dispute_evidence`, `user_blocks`, and `notification_preferences` are deferred to Phase 2.
-
 ---
 
 ## 🔌 API Overview
 
-- **Base URL:** `/api/v1`
-- **Authentication:** Bearer JWT in `Authorization` header; refresh token transmitted via HttpOnly cookie
-- **Response Format:** Standardized JSON envelopes
+* **Base URL:** `/api/v1`
+* **Authentication:** Bearer JWT in `Authorization` header; refresh token transmitted via HttpOnly cookie
+* **Response Format:** Standardized JSON envelopes
 
 ```json
 // Success Response Envelope
@@ -259,308 +309,89 @@ Data is modeled using **Prisma ORM** targeting **PostgreSQL**. All primary keys 
 
 ---
 
-## 📁 Project & Folder Structure
-
-UniMarket follows a **Domain-Based Modular Monolith** architecture on the backend, a **Feature-Sliced** architecture on the frontend, and an isolated **Shared Contracts** package in an npm-managed monorepo.
-
-### Architectural Rules & Patterns
-
-1. **Modular Monolith (`apps/api`):**
-   - Organized by business domain (`modules/`), not technical layers.
-   - Strict internal layering: `routes → controller → service → repository → Prisma`.
-   - Controllers handle only HTTP requests/responses and validation.
-   - Services contain pure business logic and emit domain events.
-   - Repositories encapsulate all Prisma queries; Prisma is never called directly from controllers or services.
-   - Cross-domain interactions occur via public module facades (`index.ts`) or the in-process `EventBus` (`apps/api/src/platform/events/event-bus.ts`).
-
-2. **Feature-Sliced SPA (`apps/web`):**
-   - Each feature in `features/` maps 1:1 to a backend domain (`auth`, `verification`, `listings`, `requests`, `chat`, `deals`, `profile`, `ratings`, `admin`, `landing`).
-   - Domain-agnostic UI primitives, layout wrappers, and API clients live in `shared/`.
-   - Client routes lazily load feature pages.
-
-3. **Single Source of Truth (`packages/shared`):**
-   - Both `apps/api` and `apps/web` import Zod schemas, TypeScript DTOs, enums, error codes, and limits from `@unimarket/shared`.
-   - Neither the API nor the Web client can drift from the API contract.
-
----
-
-### Detailed Directory Tree
+## 📁 Repository Structure
 
 ```
 unimarket/
 ├── apps/
-│   ├── api/                                      # Express.js Modular Monolith Backend
+│   ├── api/                         # Backend Express Modular Monolith
 │   │   ├── prisma/
-│   │   │   ├── schema.prisma                     # 14 active MVP database models
-│   │   │   ├── migrations/                       # Deterministic SQL migrations
-│   │   │   └── seed/                             # Campus seed runner & Ethiopian demo data
-│   │   │       └── index.ts
+│   │   │   ├── schema.prisma        # Complete Prisma schema
+│   │   │   ├── migrations/          # SQL migrations
+│   │   │   └── seed/                # Fixtures for Ethiopian campus demo
 │   │   ├── src/
-│   │   │   ├── main.ts                           # Server entrypoint (loads env, starts Express)
-│   │   │   ├── app.ts                            # Express application setup & middleware pipeline
-│   │   │   ├── routes.ts                         # Root router mounting /api/v1 domain routes
-│   │   │   ├── types/
-│   │   │   │   └── express.d.ts                  # Typed request extensions (req.user, req.requestId)
-│   │   │   │
-│   │   │   ├── platform/                         # Shared infrastructure & cross-cutting platform concerns
-│   │   │   │   ├── config/                       # Zod-validated configuration & environment loader
-│   │   │   │   │   ├── env.ts                    # Strict env schema (fails fast on startup)
-│   │   │   │   │   └── index.ts                  # Typed config singleton (db, jwt, storage, cors)
-│   │   │   │   ├── database/                     # Database access layer
-│   │   │   │   │   ├── prisma.client.ts          # Singleton Prisma client instance
-│   │   │   │   │   └── db-url-sanitizer.ts       # Strips credentials before logging connection strings
-│   │   │   │   ├── errors/                       # Standard error hierarchy
-│   │   │   │   │   ├── app-error.ts              # Base AppError class (status, code, details)
-│   │   │   │   │   ├── http-errors.ts            # BadRequest, Unauthorized, Forbidden, NotFound, Conflict
-│   │   │   │   │   └── prisma-error-mapper.ts    # Translates Prisma P2002/P2025 errors to HTTP codes
-│   │   │   │   ├── events/                       # In-process asynchronous event bus
-│   │   │   │   │   ├── event-bus.ts              # Typed EventEmitter wrapper
-│   │   │   │   │   └── event-types.ts            # Strongly typed domain event payloads
-│   │   │   │   ├── http/                         # HTTP helpers & middleware utilities
-│   │   │   │   │   ├── async-handler.ts          # Wraps controllers to automatically catch & forward errors
-│   │   │   │   │   └── response.ts               # Standardized success/error response builders
-│   │   │   │   ├── jobs/                         # In-process scheduled jobs (node-cron)
-│   │   │   │   │   └── scheduler.ts              # Cron jobs: stale deal expiry, suspension lift
-│   │   │   │   ├── logger/                       # High-performance structured logging
-│   │   │   │   │   ├── logger.ts                 # Pino logger instance
-│   │   │   │   │   └── redact.ts                 # PII redaction (passwords, tokens, ID numbers)
-│   │   │   │   ├── middleware/                   # Express middleware stack
-│   │   │   │   │   ├── authenticate.middleware.ts    # JWT verification -> populates req.user
-│   │   │   │   │   ├── optional-auth.middleware.ts   # Attaches user if token present (for public feeds)
-│   │   │   │   │   ├── require-role.middleware.ts    # Role-based access control ('admin' guard)
-│   │   │   │   │   ├── require-verified.middleware.ts# Enforces verified student/staff status
-│   │   │   │   │   ├── rate-limit.middleware.ts      # In-memory IP/route rate limiters
-│   │   │   │   │   ├── validate.middleware.ts        # Zod request validator ({ body, query, params })
-│   │   │   │   │   ├── security.middleware.ts        # Helmet security headers & CORS policy
-│   │   │   │   │   ├── request-id.middleware.ts      # Assigns/propagates X-Request-ID
-│   │   │   │   │   ├── error-handler.middleware.ts   # Central error handling to standard envelope
-│   │   │   │   │   └── not-found.middleware.ts       # 404 handler for undefined endpoints
-│   │   │   │   ├── security/                     # Encryption, hashing & authentication tokens
-│   │   │   │   │   ├── jwt.ts                    # Signs & verifies short-lived access tokens
-│   │   │   │   │   ├── token-hash.ts             # SHA-256 hashing for refresh token rotation
-│   │   │   │   │   ├── password.ts               # bcrypt hashing and validation
-│   │   │   │   │   └── crypto.ts                 # AES-256-GCM encryption & HMAC-SHA256 for student IDs
-│   │   │   │   └── storage/                      # Media storage providers
-│   │   │   │       ├── storage.interface.ts      # StorageProvider contract (presign, delete)
-│   │   │   │       ├── r2.storage.ts             # Cloudflare R2 / AWS S3 presigned URL driver
-│   │   │   │       ├── local.storage.ts          # Local disk fallback for development
-│   │   │   │       └── index.ts                  # Provider factory based on STORAGE_PROVIDER
-│   │   │   │
-│   │   │   └── modules/                          # Business Domain Modules
-│   │   │       ├── auth/                         # Authentication & session rotation
-│   │   │       │   ├── auth.controller.ts
-│   │   │       │   ├── auth.routes.ts
-│   │   │       │   ├── auth.service.ts
-│   │   │       │   ├── auth.repository.ts        # Refresh token persistence & revocation
-│   │   │       │   └── index.ts
-│   │   │       ├── verification/                 # Campus identity verification
-│   │   │       │   ├── verification.controller.ts
-│   │   │       │   ├── verification.routes.ts
-│   │   │       │   └── verification.service.ts   # Student ID / provider credentials review
-│   │   │       ├── users/                        # Profiles & public identity
-│   │   │       │   ├── users.controller.ts
-│   │   │       │   ├── users.routes.ts
-│   │   │       │   ├── users.service.ts
-│   │   │       │   └── users.repository.ts
-│   │   │       ├── listings/                     # Marketplace items & services
-│   │   │       │   ├── listings.controller.ts
-│   │   │       │   ├── listings.routes.ts
-│   │   │       │   ├── listings.service.ts
-│   │   │       │   ├── listings.repository.ts
-│   │   │       │   └── listings.search.ts        # Category, keyword, price range & sort query builder
-│   │   │       ├── requests/                     # Student demand board
-│   │   │       │   ├── requests.controller.ts
-│   │   │       │   ├── requests.routes.ts
-│   │   │       │   └── requests.service.ts       # "I can help" matching trigger
-│   │   │       ├── messages/                     # Near-real-time polling chat
-│   │   │       │   ├── messages.controller.ts
-│   │   │       │   ├── messages.routes.ts
-│   │   │       │   └── messages.service.ts       # Thread retrieval with cursor pagination
-│   │   │       ├── transactions/                 # Two-sided deals state machine
-│   │   │       │   ├── transactions.controller.ts
-│   │   │       │   ├── transactions.routes.ts
-│   │   │       │   └── transactions.service.ts   # Accept, decline, cancel & dual confirmation
-│   │   │       ├── payments/                     # Offline cash/transfer payment records
-│   │   │       │   ├── payments.controller.ts
-│   │   │       │   ├── payments.routes.ts
-│   │   │       │   └── payments.service.ts       # Recorded payment audit trail (non-escrow)
-│   │   │       ├── ratings/                      # Post-deal feedback & reviews
-│   │   │       │   ├── ratings.controller.ts
-│   │   │       │   ├── ratings.routes.ts
-│   │   │       │   └── ratings.service.ts        # Atomic recalculation of average ratings
-│   │   │       ├── reports/                      # Content moderation & auto-hide
-│   │   │       │   ├── reports.controller.ts
-│   │   │       │   ├── reports.routes.ts
-│   │   │       │   └── reports.service.ts        # 3-report auto-hide threshold trigger
-│   │   │       ├── notifications/                # In-app notification center
-│   │   │       │   ├── notifications.controller.ts
-│   │   │       │   ├── notifications.routes.ts
-│   │   │       │   ├── notifications.service.ts
-│   │   │       │   └── notifications.subscribers.ts # EventBus subscribers dispatching alerts
-│   │   │       ├── uploads/                      # Direct media upload URLs
-│   │   │       │   ├── uploads.controller.ts
-│   │   │       │   ├── uploads.routes.ts
-│   │   │       │   └── uploads.service.ts        # S3/R2 presigned upload authorization
-│   │   │       ├── admin/                        # Back-office moderation console
-│   │   │       │   ├── admin.controller.ts
-│   │   │       │   ├── admin.routes.ts
-│   │   │       │   └── admin.service.ts          # Verification queue, reports, suspension & stats
-│   │   │       ├── audit/                        # Append-only compliance log
-│   │   │       │   └── audit.service.ts          # Immutable administrative audit logging
-│   │   │       └── health/                       # Liveness & readiness probes
-│   │   │           ├── health.controller.ts
-│   │   │           └── health.routes.ts
-│   │   ├── tests/
-│   │   │   ├── unit/                             # Isolated service & controller unit tests
-│   │   │   ├── e2e/                              # End-to-end API integration tests (supertest)
-│   │   │   ├── factories/                        # Mock data builders (users, listings, deals)
-│   │   │   └── setup/                            # Test database setup & migration fixtures
+│   │   │   ├── main.ts              # HTTP & Express bootstrap
+│   │   │   ├── app.ts               # Middleware chain configuration
+│   │   │   ├── routes.ts            # Top-level API route registration
+│   │   │   ├── modules/             # Business domain modules
+│   │   │   │   ├── auth/
+│   │   │   │   ├── verification/
+│   │   │   │   ├── users/
+│   │   │   │   ├── listings/
+│   │   │   │   ├── requests/
+│   │   │   │   ├── messages/
+│   │   │   │   ├── transactions/
+│   │   │   │   ├── payments/
+│   │   │   │   ├── ratings/
+│   │   │   │   ├── reports/
+│   │   │   │   ├── notifications/
+│   │   │   │   ├── uploads/
+│   │   │   │   └── admin/
+│   │   │   └── platform/            # Core runtime & cross-cutting utilities
+│   │   │       ├── config/          # Environment validation (Zod)
+│   │   │       ├── database/        # Prisma client singleton
+│   │   │       ├── errors/          # AppError classes & HTTP error mappers
+│   │   │       ├── events/          # In-process EventBus
+│   │   │       ├── jobs/            # node-cron scheduled background tasks
+│   │   │       ├── logger/          # Pino logger & PII redaction
+│   │   │       ├── middleware/      # Auth, role guard, rate limit, validation
+│   │   │       ├── security/        # JWT service, crypto (AES-256-GCM), bcrypt
+│   │   │       └── storage/         # S3/R2 presigner & local fallback
+│   │   ├── tests/                   # Unit & E2E integration test suites
 │   │   ├── Dockerfile
 │   │   └── package.json
 │   │
-│   └── web/                                      # React 18 SPA Frontend (Vite)
+│   └── web/                         # Frontend React 18 SPA (Vite)
 │       ├── public/
-│       │   └── locales/                          # Lazy-loaded i18n dictionaries
-│       │       ├── en/landing.json               # English copy
-│       │       └── am/landing.json               # Amharic localization copy
+│       │   └── locales/             # i18n JSON files (en, am)
 │       ├── src/
-│       │   ├── main.tsx                          # App mount point & global providers
-│       │   ├── App.tsx                           # Layout routing with React Router v7
-│       │   ├── vite-env.d.ts
-│       │   ├── styles/
-│       │   │   └── globals.css                   # Tailwind CSS layers & color design tokens
-│       │   │
-│       │   ├── features/                         # Feature-Sliced Business Domains
-│       │   │   ├── auth/                         # Authentication & credentials
-│       │   │   │   ├── LoginPage.tsx             # Campus login screen
-│       │   │   │   ├── RegisterPage.tsx          # Multi-step registration with AAU selector
-│       │   │   │   └── auth.store.ts             # Zustand store for user session & in-memory token
-│       │   │   ├── verification/                 # Verification status & submission
-│       │   │   │   └── VerificationPage.tsx      # Student ID upload & approval status card
-│       │   │   ├── listings/                     # Marketplace browsing & management
-│       │   │   │   ├── ListingsFeedPage.tsx      # Main feed with category tabs & debounced search
-│       │   │   │   ├── ListingDetailPage.tsx     # Full item details, seller badge & action bar
-│       │   │   │   ├── ListingCard.tsx           # Feed card component
-│       │   │   │   ├── ListingFilters.tsx        # Type, price, and category filter bar
-│       │   │   │   ├── CreateListingPage.tsx     # 8-type creation wizard with photo uploader
-│       │   │   │   ├── EditListingModal.tsx      # In-place listing update modal
-│       │   │   │   └── MyListingsPage.tsx        # "My Items" inventory management
-│       │   │   ├── requests/                     # Student demand board
-│       │   │   │   ├── RequestsFeedPage.tsx      # Open requests & swap demands
-│       │   │   │   └── CreateRequestPage.tsx     # Post needed item/service with budget
-│       │   │   ├── chat/                         # Direct messaging
-│       │   │   │   └── MessagesPage.tsx          # Polling conversation list & message thread view
-│       │   │   ├── deals/                        # Transactions & handover
-│       │   │   │   └── DealsPage.tsx             # Two-sided deal inspector & confirmation buttons
-│       │   │   ├── profile/                      # User profile & public identity
-│       │   │   │   └── ProfilePage.tsx           # Public ratings, stats, active listings & bio
-│       │   │   ├── ratings/                      # Feedback & reviews
-│       │   │   │   ├── StarRating.tsx            # 1-5 star interactive rating component
-│       │   │   │   ├── RatingModal.tsx           # Post-completion review submission dialog
-│       │   │   │   ├── ReviewList.tsx            # Chronological review list on profile
-│       │   │   │   └── RatingDistribution.tsx    # Star count breakdown visualization
-│       │   │   ├── admin/                        # Back-office administration
-│       │   │   │   └── AdminDashboardPage.tsx    # Verifications queue, report resolution & suspensions
-│       │   │   └── landing/                      # Marketing & Public Discovery
-│       │   │       ├── pages/LandingPage.tsx     # Campus marketing landing page
-│       │   │       └── components/               # Hero, WaysToTrade, CategoryShowcase, TrustSection
-│       │   │
-│       │   └── shared/                           # Reusable UI Primitives & Utilities
-│       │       ├── api/
-│       │       │   └── api-client.ts             # Axios client with auto-refresh cookie interceptors
-│       │       ├── components/
-│       │       │   ├── layout/                   # Structural page shells
-│       │       │   │   ├── AppLayout.tsx         # Authenticated shell (TopNav, BottomNav, Main container)
-│       │       │   │   ├── PublicLayout.tsx      # Unauthenticated header & footer wrapper
-│       │       │   │   ├── Navbar.tsx            # Header with search, nav links & unread badge
-│       │       │   │   └── BottomNav.tsx         # Mobile-first sticky bottom navigation
-│       │       │   ├── ui/                       # Design system primitives
-│       │       │   │   ├── Button.tsx
-│       │       │   │   ├── Card.tsx
-│       │       │   │   ├── Input.tsx
-│       │       │   │   ├── Badge.tsx
-│       │       │   │   ├── Avatar.tsx
-│       │       │   │   ├── Modal.tsx
-│       │       │   │   ├── Sheet.tsx
-│       │       │   │   ├── Accordion.tsx
-│       │       │   │   └── ImageUpload.tsx       # Client-side image compression & preview
-│       │       │   ├── LanguageSwitcher.tsx      # English / Amharic locale toggle
-│       │       │   └── SEO.tsx                   # OpenGraph & title metadata injector
-│       │       ├── hooks/
-│       │       │   └── useNavBadges.ts           # Periodic poller for unread messages & pending deals
-│       │       ├── i18n/
-│       │       │   └── index.ts                  # react-i18next configuration
-│       │       └── utils/
-│       │           ├── cn.ts                     # clsx + tailwind-merge helper
-│       │           ├── media.ts                  # Media URL resolver & fallback placeholders
-│       │           └── errors.ts                 # API error message extractor
-│       ├── nginx/
-│       │   ├── nginx.conf                        # Production Nginx reverse proxy configuration
-│       │   └── default.conf                      # SPA client routing fallback (try_files /index.html)
-│       ├── vite.config.ts
-│       ├── tailwind.config.ts
+│       │   ├── main.tsx
+│       │   ├── App.tsx              # React Router v7 routes & layout setup
+│       │   ├── features/            # Feature-sliced modules
+│       │   │   ├── auth/            # Login, register, auth store
+│       │   │   ├── verification/    # ID submission and status
+│       │   │   ├── listings/        # Marketplace feed, cards, create wizard
+│       │   │   ├── requests/        # Student demand board
+│       │   │   ├── chat/            # In-app polling conversation view
+│       │   │   ├── deals/           # Deals page & confirmation actions
+│       │   │   ├── profile/         # User profile & public review page
+│       │   │   ├── admin/           # Moderation & verification queue UI
+│       │   │   └── landing/         # Public marketing landing page
+│       │   └── shared/              # Reusable UI primitives and utilities
+│       │       ├── api/             # Axios client with refresh interceptors
+│       │       ├── components/ui/   # Button, Card, Modal, Input, Badge, Sheet
+│       │       ├── hooks/           # useNavBadges, useDebounce, etc.
+│       │       ├── i18n/            # Internationalization config
+│       │       └── utils/           # Utility helpers (cn, formatters)
+│       ├── nginx/                   # Production reverse-proxy config
 │       ├── Dockerfile
+│       ├── vite.config.ts
 │       └── package.json
 │
 ├── packages/
-│   ├── shared/                                   # Shared Contracts (Single Source of Truth)
+│   ├── shared/                      # Contracts shared between api and web
 │   │   ├── src/
-│   │   │   ├── enums/                            # Domain Enums (State Machines & Roles)
-│   │   │   │   ├── user.enums.ts                 # UserType, Role, VerificationStatus, AvailabilityStatus
-│   │   │   │   ├── listing.enums.ts              # ListingType (8 types), ListingStatus (active, hidden, removed)
-│   │   │   │   ├── request.enums.ts              # RequestType, RequestStatus (open, matched, closed)
-│   │   │   │   ├── transaction.enums.ts          # TransactionStatus, PaymentMethod, PaymentStatus
-│   │   │   │   ├── report.enums.ts               # ReportType, ReportCategory, ReportStatus
-│   │   │   │   ├── notification.enums.ts         # NotificationType
-│   │   │   │   └── index.ts
-│   │   │   ├── schemas/                          # Shared Zod Validation Schemas
-│   │   │   │   ├── auth.schemas.ts               # Login & registration validation
-│   │   │   │   ├── verification.schemas.ts       # Student & provider submission schemas
-│   │   │   │   ├── users.schemas.ts              # Profile update schemas
-│   │   │   │   ├── listings.schemas.ts           # Listing CRUD & metadata validation
-│   │   │   │   ├── requests.schemas.ts           # Demand board validation
-│   │   │   │   ├── messages.schemas.ts           # Chat payload validation
-│   │   │   │   ├── transactions.schemas.ts       # Deal creation & state transition schemas
-│   │   │   │   ├── payments.schemas.ts           # Offline payment recording schema
-│   │   │   │   ├── ratings.schemas.ts            # 1-5 star review submission schema
-│   │   │   │   ├── reports.schemas.ts            # Community report schema
-│   │   │   │   ├── notifications.schemas.ts      # Notification query & update schemas
-│   │   │   │   ├── uploads.schemas.ts            # Presigned URL request schema
-│   │   │   │   ├── admin.schemas.ts              # Admin moderation & user suspension schemas
-│   │   │   │   ├── common.schemas.ts             # Pagination, UUID, phone & currency schemas
-│   │   │   │   └── index.ts
-│   │   │   ├── types/                            # Inferred TypeScript Types & DTOs
-│   │   │   │   ├── api.types.ts                  # ApiSuccess<T>, ApiError, PaginationMeta
-│   │   │   │   ├── dto.types.ts                  # UserSummary, ListingSummary, DealObject, etc.
-│   │   │   │   └── index.ts
-│   │   │   ├── constants/                        # Global Campus Constants
-│   │   │   │   ├── categories.ts                 # Campus listing categories
-│   │   │   │   ├── error-codes.ts                # Machine-readable error codes (VALIDATION_ERROR, etc.)
-│   │   │   │   ├── limits.ts                     # File size (5 MB), text limits, page size (20)
-│   │   │   │   ├── regex.ts                      # E.164 phone & student ID regular expressions
-│   │   │   │   └── index.ts
-│   │   │   └── index.ts
-│   │   ├── tsconfig.json
+│   │   │   ├── constants/           # Categories, regex, error codes, limits
+│   │   │   ├── enums/               # Enums matching database state machines
+│   │   │   ├── schemas/             # Zod validation schemas
+│   │   │   └── types/               # TypeScript DTOs & API response shapes
 │   │   └── package.json
-│   │
-│   └── tsconfig/                                 # Shared TypeScript Base Configurations
-│       ├── base.json                             # Common compiler options
-│       ├── node.json                             # Node.js backend compiler options
-│       ├── react.json                            # React SPA compiler options
-│       └── package.json
+│   └── tsconfig/                    # Shared TypeScript configs
 │
-├── docs/                                         # Engineering & Product Documentation
-│   ├── UniMarket_MVP_PRD.md                      # Complete Product Requirements Document (v1.1)
-│   ├── UniMarket_MVP_API_Contract.md             # Standardized REST API Contract
-│   ├── UniMarket_Code_Review_Split.md            # 6-Person work distribution & review packages
-│   └── UniMarket_Folder_Structure (1).md         # Modular Monolith Folder Structure Reference Spec
-│
-├── docker/                                       # Multi-stage Container Definitions
-│   └── database/
-│       └── Dockerfile                            # Tailored PostgreSQL 16 image
-├── docker-compose.yml                            # Local development multi-container orchestration
-├── commitlint.config.cjs                         # Conventional commit message enforcement
-├── package.json                                  # Monorepo root workspaces & orchestrator scripts
+├── docs/                            # Documentation (PRD, API Contract, Split)
+├── docker/                          # Multi-stage Docker definitions
+├── docker-compose.yml               # Complete containerized local stack
+├── package.json                     # Root monorepo workspace configuration
 └── README.md
 ```
 
@@ -569,9 +400,9 @@ unimarket/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- **Node.js**: `v20.x` or `v22.x LTS` (configured in `engines: >=22.0.0`)
-- **npm**: `v10.x` or higher
-- **Docker & Docker Compose** (optional, for fully containerized setup)
+* **Node.js**: `v20.x` or `v22.x LTS` (configured in `engines: >=22.0.0`)
+* **npm**: `v10.x` or higher
+* **Docker & Docker Compose** (optional, for fully containerized setup)
 
 ---
 
@@ -613,9 +444,9 @@ unimarket/
    ```bash
    npm run dev
    ```
-   - **Frontend SPA:** [http://localhost:5173](http://localhost:5173) (or [http://localhost:3000](http://localhost:3000))
-   - **Backend API:** [http://localhost:5000](http://localhost:5000)
-   - **Prisma Studio:** `npm run db:studio` (available at [http://localhost:5555](http://localhost:5555))
+   * **Frontend SPA:** [http://localhost:5173](http://localhost:5173) (or [http://localhost:3000](http://localhost:3000))
+   * **Backend API:** [http://localhost:5000](http://localhost:5000)
+   * **Prisma Studio:** `npm run db:studio` (available at [http://localhost:5555](http://localhost:5555))
 
 ---
 
@@ -627,9 +458,9 @@ Run the full containerized stack (PostgreSQL database, Node.js API, and Nginx-se
 docker compose up -d --build
 ```
 
-- **Web Application:** [http://localhost:3000](http://localhost:3000)
-- **API Health Check:** [http://localhost:5001/health](http://localhost:5001/health)
-- **Database:** `localhost:5433`
+* **Web Application:** [http://localhost:3000](http://localhost:3000)
+* **API Health Check:** [http://localhost:5001/health](http://localhost:5001/health)
+* **Database:** `localhost:5433`
 
 To stop the containers:
 ```bash
@@ -660,10 +491,10 @@ npm run test:e2e --workspace=apps/api
 
 ## 🔐 Security & Governance Highlights
 
-- **Encrypted Student Identifiers:** Student ID numbers and verification documents are encrypted using AES-256-GCM before storage, and HMAC-SHA256 is used for unique lookup indexing to prevent plain-text PII leakage.
-- **Privacy Enforcement:** Sensitive contact details (email, phone number, physical address) are stripped from public user profiles. Only authenticated counterparts in an active deal may access communication channels.
-- **Audit Logging:** Administrative actions (verifications, suspensions, and content moderation) are recorded in an append-only `audit_log` table with timestamps and administrator IP metadata.
-- **Anti-Fraud Safeguards:** Unverified users cannot create listings, post requests, or initiate transactions. Listings receiving 3 independent community reports are automatically hidden pending administrator review.
+* **Encrypted Student Identifiers:** Student ID numbers and verification documents are encrypted using AES-256-GCM before storage, and HMAC-SHA256 is used for unique lookup indexing to prevent plain-text PII leakage.
+* **Privacy Enforcement:** Sensitive contact details (email, phone number, physical address) are stripped from public user profiles. Only authenticated counterparts in an active deal may access communication channels.
+* **Audit Logging:** Administrative actions (verifications, suspensions, and content moderation) are recorded in an append-only `audit_log` table with timestamps and administrator IP metadata.
+* **Anti-Fraud Safeguards:** Unverified users cannot create listings, post requests, or initiate transactions. Listings receiving 3 independent community reports are automatically hidden pending administrator review.
 
 ---
 
