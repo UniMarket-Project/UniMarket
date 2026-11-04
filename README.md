@@ -23,7 +23,7 @@ This project submission is prepared according to the required submission format:
 
 | Full Name | CTC ID | Team Role & Domain |
 | :--- | :--- | :--- |
-| **Bekam Dawit Mulugeta** | `CTC-6256-26` | **Backend Engineering-System Architecture** |
+| **Bekam Dawit Mulugeta** | `CTC-6256-26` | **Backend Engineering-System Architecture and database design** |
 | **Samuel Belihu Lencho** | `CTC-4166-26` | **Backend Engineering-API Development** |
 | **Daniel Worku Gemehu** | `CTC-1453-26` | **Backend Engineering-authentication and authorization ** |
 | **Desalegn Teresa Tadele** | `CTC-2097` | **Frontend Engineering and UI/UX** |
