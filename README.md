@@ -8,6 +8,10 @@
 
 This project submission is prepared according to the required submission format:
 
+### 🌐 Live Application Demo
+* **Live App URL:** **[https://unimarket-web-bm0y.onrender.com/](https://unimarket-web-bm0y.onrender.com/)**
+* **Deployment Platform:** Hosted on Render (Production React 18 SPA + Express Modular Monolith API)
+
 ### 🎥 Video Presentation (5-Minute Walkthrough)
 * **Watch Video:** **[UniMarket 5-Minute Project Demo & Walkthrough (Voiceover Included)](https://drive.google.com/file/d/1vTiRR9Qe8w9ma4cdM2P4SgxcS5zRCkjz/view?usp=sharing)**
 * **Content:** Complete demonstration of user onboarding, student ID verification, listing creation, student demand board (requests), context-aware messaging, two-sided deal confirmation, review system, and admin moderation queue.
